@@ -38,7 +38,13 @@
 		"prepublishOnly": "npm run build && npm run lint -c .eslintrc.prepublish.js nodes credentials package.json"
 	},
 	"files": [
-		"dist"
+		"dist/credentials/**/*.js",
+		"dist/credentials/**/*.d.ts",
+		"dist/nodes/**/*.js",
+		"dist/nodes/**/*.d.ts",
+		"dist/nodes/**/*.svg",
+		"dist/nodes/**/*.png",
+		"index.js"
 	],
 	"n8n": {
 		"n8nNodesApiVersion": 1,
